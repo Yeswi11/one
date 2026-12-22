@@ -1169,7 +1169,7 @@
                 <ul>
                     <li><a href="#"><i class="fas fa-home"></i> Home1</a></li>
                     <li><a href="#categories"><i class="fas fa-th-large"></i> Categories</a></li>
-                    <li><a href="#products"><i class="fas fa-fire"></i> Trending</a></li>
+                    <li><a href="#products"><i class="fas fa-fire"></i> Trendings baba</a></li>
                     <li><a href="#deals"><i class="fas fa-tag"></i> Deals</a></li>
                     <li><a href="#testimonials"><i class="fas fa-star"></i> Reviews</a></li>
                     <li><a href="#"><i class="far fa-user"></i> Account</a></li>
@@ -1189,7 +1189,7 @@
                 <h1>Discover Premium <br>Essentials</h1>
                 <p>Curated fashion, tech & accessories with free shipping on your first order. Limited-time deals await.</p>
                 <div class="actions">
-                    <button class="btn btn-primary" id="shopNow"><i class="fas fa-arrow-right"></i> Shop Now</button>
+                    <button class="btn btn-primary" id="shopNoww"><i class="fas fa-arrow-right"></i> Shop Now</button>
                     <button class="btn btn-ghost" id="exploreDeals"><i class="fas fa-clock"></i> Explore Deals</button>
                 </div>
             </div>
