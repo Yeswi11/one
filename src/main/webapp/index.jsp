@@ -1137,7 +1137,7 @@
             <nav class="main-nav" id="mainNav" aria-label="Main navigation">
                 <ul>
                     <li><a href="#" class="active"><i class="fas fa-home"></i> Home</a></li>
-                    <li><a href="#categories"><i class="fas fa-th-large"></i> Categories 12</a></li>
+                    <li><a href="#categories"><i class="fas fa-th-large"></i> Categories12</a></li>
                     <li><a href="#products"><i class="fas fa-fire"></i> Trending</a></li>
                     <li><a href="#deals"><i class="fas fa-tag"></i> Deals</a></li>
                     <li><a href="#testimonials"><i class="fas fa-star"></i> Reviews</a></li>
@@ -1357,7 +1357,7 @@
         // ============================================================
         const CATEGORIES = [
             { id: 'phones', name: 'Smartphones', icon: 'fa-mobile-alt', count: 24 },
-            { id: 'laptops', name: 'Laptops', icon: 'fa-laptop', count: 18 },
+            { id: 'laptops', name: 'Laptopss', icon: 'fa-laptop', count: 18 },
             { id: 'clothing', name: 'Clothing', icon: 'fa-tshirt', count: 42 },
             { id: 'gadgets', name: 'Gadgets', icon: 'fa-headphones', count: 31 },
             { id: 'footwear', name: 'Footwear', icon: 'fa-shoe-prints', count: 27 },
