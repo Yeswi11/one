@@ -1189,7 +1189,7 @@
                 <h1>Discover Premium <br>Essentials</h1>
                 <p>Curated fashion, tech & accessories with free shipping on your first order. Limited-time deals await.</p>
                 <div class="actions">
-                    <button class="btn btn-primary" id="shopNoww"><i class="fas fa-arrow-right"></i> Shop Now</button>
+                    <button class="btn btn-primary" id="shopNoww"><i class="fas fa-arrow-right"></i> Shop Noww</button>
                     <button class="btn btn-ghost" id="exploreDeals"><i class="fas fa-clock"></i> Explore Deals</button>
                 </div>
             </div>
