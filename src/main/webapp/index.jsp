@@ -1196,7 +1196,7 @@
         </section>
 
         <!-- CATEGORIES -->
-        <section class="section" id="categories" aria-labelledby="cat-title">
+        <section class="section" id="categories 1" aria-labelledby="cat-title">
             <div class="container">
                 <div class="section-header">
                     <div class="title-group">
